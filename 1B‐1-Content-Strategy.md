@@ -54,6 +54,7 @@ Leslie needs a way to easily and quickly purchase a gift certificate and know ho
 * Newsletter sign-up
 * Primary navigation links
 * Privacy & copywright
+* Disclaimers
 
 ### Home page
 1. Hero
@@ -66,6 +67,7 @@ Leslie needs a way to easily and quickly purchase a gift certificate and know ho
   * Hedging
   * Edibles
   * Vines, Grasses & other plants
+  * Disclaimers (return policy and we do not sell the following...)
 3. Garden Supplies
 * Mulch and Soil
 * Landscaping Rocks
@@ -81,7 +83,6 @@ Leslie needs a way to easily and quickly purchase a gift certificate and know ho
 7. About Us
 * Our Story
 * Our Team
-* Disclaimers
 * Testimonials
 8. CTA: Newsletter sign-up
 
@@ -136,12 +137,9 @@ Leslie needs a way to easily and quickly purchase a gift certificate and know ho
 ### About us
 1. Our Story and Values
 
-2. Disclaimers
-* Return Policy
-* We do not sell the following...
-3. Meet our Team
+2. Meet our Team
 
-4. Testimonials
+3. Testimonials
 
 
 
