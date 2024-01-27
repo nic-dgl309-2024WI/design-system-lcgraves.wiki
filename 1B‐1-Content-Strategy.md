@@ -23,14 +23,14 @@ Pat needs a way to quickly find out about plant availability, price and quantity
 Leslie needs a way to easily and quickly purchase a gift certificate and know how much to spend so that she can give her best friend a fig tree for her birthday.
 
 ## Call to actions
-Increase sales: "Find your perfect plant!"
-Increase sales: "Share the love for greenery - buy a gift certificate now!"
-Increase sales: "Discover bulk rates and contractor discounts"
-Increase Sales: "Talk to one of our green experts"
-Increase Sales: "Get inspired - visit our garden store today!"
-Community engagement: "Cultivate your green thumb - learn how to grow glants!"
-Community engagement: "Get to know our story and values"
-Community engagement: "Join our plant community - sign up now!"
+* Increase sales: "Find your perfect plant!"
+* Increase sales: "Share the love for greenery - buy a gift certificate now!"
+* Increase sales: "Discover bulk rates and contractor discounts"
+* Increase Sales: "Talk to one of our green experts"
+* Increase Sales: "Get inspired - visit our garden store today!"
+* Community engagement: "Cultivate your green thumb - learn how to grow glants!"
+* Community engagement: "Get to know our story and values"
+* Community engagement: "Join our plant community - sign up now!"
 
 ## Content outline
 ### Universal content
@@ -120,7 +120,7 @@ Community engagement: "Join our plant community - sign up now!"
 1. Delivery
 2. Plant installation
 
-### Garden Tips
+### Garden Resources
 1. Planting Tips for Trees & Shrubs
 2. Plant Spacing Advice for Hedging
 3. Annette's Favourite Trees & Shrubs
