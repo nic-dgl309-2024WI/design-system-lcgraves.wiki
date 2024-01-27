@@ -67,16 +67,19 @@ Leslie needs a way to easily and quickly purchase a gift certificate and know ho
   * Edibles
   * Vines, Grasses & other plants
 3. Garden Supplies
-
+* Mulch and Soil
+* Landscaping Rocks
+* Decorative Pots
+* Garden Ornaments
 4. Services
-* Plant delivery
-* Mulch delivery
+* We deliver!
+* Plant installation
 5. Garden Resources
 
 6. Gift Cards
 
 7. About Us
-* Our Story and Values
+* Our Story
 * Our Team
 * Disclaimers
 * Testimonials
@@ -117,7 +120,7 @@ Leslie needs a way to easily and quickly purchase a gift certificate and know ho
 * Benches
 
 ### Services
-1. Delivery
+1. We deliver!
 2. Plant installation
 
 ### Garden Resources
