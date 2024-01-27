@@ -28,7 +28,7 @@ Leslie needs a way to easily and quickly purchase a gift certificate and know ho
 * Increase sales: "Discover bulk rates and contractor discounts"
 * Increase Sales: "Talk to one of our green experts"
 * Increase Sales: "Get inspired - visit our garden store today!"
-* Community engagement: "Cultivate your green thumb - learn how to grow glants!"
+* Community engagement: "Cultivate your green thumb - learn how to grow plants!"
 * Community engagement: "Get to know our story and values"
 * Community engagement: "Join our plant community - sign up now!"
 
