@@ -54,7 +54,6 @@ Leslie needs a way to easily and quickly purchase a gift certificate and know ho
 * Newsletter sign-up
 * Primary navigation links
 * Privacy & copywright
-* Disclaimers
 
 ### Home page
 1. Hero
@@ -136,10 +135,5 @@ Leslie needs a way to easily and quickly purchase a gift certificate and know ho
 
 ### About us
 1. Our Story and Values
-
 2. Meet our Team
-
 3. Testimonials
-
-
-
