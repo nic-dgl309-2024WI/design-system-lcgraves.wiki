@@ -96,7 +96,7 @@ Leslie needs a way to easily and quickly purchase a gift certificate and know ho
 
 
 ### Plants (Section Header / Parent Category)
-#### 1. Trees (sub-page)
+**1. Trees** (sub-page)
   * Conifers
     * Cards with plant names
   * Decidous
@@ -109,20 +109,21 @@ Leslie needs a way to easily and quickly purchase a gift certificate and know ho
   * Evergreen
     * Cards with plant names
 
-####2. Shrubs (sub-page)
+**2. Shrubs** (sub-page)
   * Conifer Shrubs
     * Cards with plant names
   * Deciduous Shrubs
     * Cards with plant names
   * Flowering Shrubs
     * Cards with plant names
-####3. Hedging (sub-page)
+
+**3. Hedging** (sub-page)
   * Cards with plant names
 
-####4. Edibles (sub-page)
+**4. Edibles** (sub-page)
   * Cards with plant names
 
-####5. Vines, Grasses & other plants (sub-page)
+**5. Vines, Grasses & other plants** (sub-page)
   * Cards with plant names
 
 ### Garden Supplies
