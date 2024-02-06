@@ -78,7 +78,7 @@ Leslie needs a way to easily and quickly purchase a gift certificate and know ho
 * Landscaping Rocks
 * Decorative Pots
 * Garden Ornaments
-* “Bring your garden to life with our gardening supplies!”
+* CTA: “Bring your garden to life with our gardening supplies!”
 4. Services
 * We deliver!
 * Plant installation
