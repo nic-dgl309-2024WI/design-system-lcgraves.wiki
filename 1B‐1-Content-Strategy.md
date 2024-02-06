@@ -28,8 +28,10 @@ Leslie needs a way to easily and quickly purchase a gift certificate and know ho
 * Increase sales: "Discover bulk rates and contractor discounts"
 * Increase Sales: "Talk to one of our green experts"
 * Increase Sales: "Get inspired - visit our garden store today!"
+* Increase Sales: “Bring your garden to life with our gardening supplies!”
 * Community engagement: "Cultivate your green thumb - learn how to grow plants!"
 * Community engagement: "Get to know our story and values"
+* Community engagement: "Meet our team!"
 * Community engagement: "Join our plant community - sign up now!"
 
 ## Content outline
@@ -52,6 +54,7 @@ Leslie needs a way to easily and quickly purchase a gift certificate and know ho
 * Hours of operation
 * Location
 * Newsletter sign-up
+  * CTA: “Join our plant community - sign up now!”
 * Primary navigation links
 * Privacy & copywright
 
@@ -59,49 +62,68 @@ Leslie needs a way to easily and quickly purchase a gift certificate and know ho
 1. Hero
 * Business Name & tagline
 * CTA: "Find your perfect plant!"
-* Promotion announcements
+* Promotional announcements
 2. Plants
   * Trees
   * Shrubs
   * Hedging
   * Edibles
-  * Vines, Grasses & other plants
+  * Vines, Grasses & other plants  
+  * CTA: “Find your perfect plant!”
+  * CTA: “Talk to one of our green experts!” 
+  * CTA: “Discover bulk rates and contractor discounts!”
   * Disclaimers (return policy and we do not sell the following...)
 3. Garden Supplies
 * Mulch and Soil
 * Landscaping Rocks
 * Decorative Pots
 * Garden Ornaments
+* “Bring your garden to life with our gardening supplies!”
 4. Services
 * We deliver!
 * Plant installation
+* CTA: “Find out more about our delivery and installation services“
 5. Garden Resources
-
+* CTA: “Cultivate your green thumb - learn how to grow plants!”
 6. Gift Cards
-
+* CTA: “Share the love for greenery - buy a gift certificate now!”
 7. About Us
 * Our Story
+  * CTA: "Get to know our story and values"
 * Our Team
+  * CTA: “Meet our team!”
 * Testimonials
-8. CTA: Newsletter sign-up
 
-### Plants
-1. Trees
+
+### Plants (Section Header / Parent Category)
+#### 1. Trees (sub-page)
   * Conifers
+    * Cards with plant names
   * Decidous
     * Japanese Maples
+       * Cards with plant names
     * Fruit Trees
+       * Cards with plant names
     * Flowering Trees
+       * Cards with plant names
   * Evergreen
-2. Shrubs
+    * Cards with plant names
+
+####2. Shrubs (sub-page)
   * Conifer Shrubs
+    * Cards with plant names
   * Deciduous Shrubs
+    * Cards with plant names
   * Flowering Shrubs
-3. Hedging
+    * Cards with plant names
+####3. Hedging (sub-page)
+  * Cards with plant names
 
-4. Edibles
+####4. Edibles (sub-page)
+  * Cards with plant names
 
-5. Vines, Grasses & other plants
+####5. Vines, Grasses & other plants (sub-page)
+  * Cards with plant names
 
 ### Garden Supplies
 1. Mulch & Soil
