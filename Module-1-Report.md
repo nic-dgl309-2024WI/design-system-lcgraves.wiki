@@ -1,8 +1,8 @@
 # Report and project revisions
 ## Tasks
-* Created my [Developer Page](https://dgl309.lgraves.imgd.ca/) and made it live
+* Created my [developer page](https://dgl309.lgraves.imgd.ca/) and made it live
 * Developed a content strategy for a redesign of the [Outback Nursery Website](https://www.outbacknursery.ca/)
-* Designed a site map based on the content strategy
+* Designed a [site map](https://github.com/nic-dgl309-2024WI/design-system-lcgraves/wiki/1B%E2%80%902-Annotated-site-map) based on the content strategy
 
 ## Feedback
 * my site map did not reflect all of the content in my content strategy (sub-pages and CTAs were missing in my content strategy)
