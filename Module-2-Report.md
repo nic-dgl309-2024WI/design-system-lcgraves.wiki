@@ -24,4 +24,11 @@
 * After the feedback I received, I created a few designs in XD Design and changed some of my colours and the serif font I had chosen because I felt the new colours and font worked better together
 * After doing the mockups, I feel more confident with the colours and fonts I settled on whereas before I still felt really lost and unsure about whether the colours and fonts I had initially chosen would actually work together
 
+**Did anything really 'click' for you in this part of your project?**
+* I feel I'm getting more comfortable with the Block-Element--Modifier methodology
+* I really enjoyed learning more about Typography. When I first started the program this past fall, I couldn't tell the difference between serif and sans serif fonts.
+
+**How are you feeling about your project overall?**
+* I am feeling more confident about the project than at the end of the last module. The BEM methodology was definitely challenging to learn but I feel more comfortable with it now and am excited to start creating reusable components for the site.
+
 
