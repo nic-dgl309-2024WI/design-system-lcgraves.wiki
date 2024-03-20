@@ -1,32 +1,34 @@
 # Report and project revisions
 ## Tasks
-* Created spacing, layout and container classes
-* Coded layout for design system pages
-* Created a [spacing page](https://dgl309.lgraves.imgd.ca/spacing.html) and a [containers page(https://dgl309.lgraves.imgd.ca/containers.html) 
-* Apply typography, spacing and container classes to [developer page](https://dgl309.lgraves.imgd.ca/about-me.html) to match styling of Outback Nursery redesign site
-* Created wireframes for desktop and mobile versions of Outback Nursery redesign site
+* Created a [design system template](https://dgl309.lgraves.imgd.ca/index.html) for the redesign of the [Outback Nursery Website](https://www.outbacknursery.ca/)
+* Chose colours for the redesign of the website and created a [Colours page](https://dgl309.lgraves.imgd.ca/colours.html)
+* Chose two typefaces for redesign and determined fonts (sizes, weights, line-heights, letter-spacing, font-style, etc.) and created a [Typography page](https://dgl309.lgraves.imgd.ca/typography.html) on design system website
 
 ## Feedback
-### Feedback for Spacing and Layout Tasks
-* My side and top navigation were not responsive
-* I did not prevent overflow bounce when scrolling
-* My styling was not consistent across the Colours, Typography, Spacing and Container pages
-### Feedback for Wireframes
-* I did not include breadcrumbs
-* I included navigation links in footer but don't need to if top navigation is sticky
-* 'Get inspired - visit us' should take user to map in footer, not away from the page to google maps
-* Plants section should use accordion to organize layout instead of carousel
-* Pagination can be used with carousel in Testimonials
+### Feedback for Colours Page
+* I did not indicate the uses for the colours I had selected
+* I didn't make a swatch for every colour I selected
+* I didn't include the utility class names for background and text colours
+### Feedback for Typography Page
+* I didn't make it evident what each font is used for
+* I didn't comment all rulesets in the CSS code 
+* I didn't comment all of the content blocks in HTML
 
 ## Revisions
 * I made all necessary revisions to address the feedback
+* I also changed some of the colours and the serif font after creating some mockups of the site in XD Design
 
 ## Reflection
 **What would I do differently?** 
-* In retrospect, I would spend more time planning the responsive aspects of my navigation and layout. I would also pay more attention next time to ensure that all of my styling is consistent across the design system's pages.
+* Before choosing colours and fonts, I would do some exploratory mockups first in XD Design to get a sense of how the colours and fonts would work together on the site
+* After the feedback I received, I created a few designs in XD Design and changed some of my colours and the serif font I had chosen because I felt the new colours and font worked better together
+* After doing the mockups, I feel more confident with the colours and fonts I settled on whereas before I still felt really lost and unsure about whether the colours and fonts I had initially chosen would actually work together
 
 **Did anything really 'click' for you in this part of your project?**
-* I think theoretically I understood that everything had to be consistent in terms of style, but then it was pointed out to me that I had styled certain elements completely differently on different pages. I think this helped me realize that every detail and element is important and contributes to a cohesive design system.
+* I feel I'm getting more comfortable with the Block-Element--Modifier methodology
+* I really enjoyed learning more about Typography. When I first started the program this past fall, I couldn't tell the difference between serif and sans serif fonts.
 
 **How are you feeling about your project overall?**
-* Overall, I am optimistc about the progress of the design system and am excited to apply the styles to the Outback Nursery Re-design site! 
+* I am feeling more confident about the project than at the end of the last module. The BEM methodology was definitely challenging to learn but I feel more comfortable with it now and am excited to start creating reusable components for the site.
+
+
