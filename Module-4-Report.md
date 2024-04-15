@@ -13,4 +13,15 @@
 * Fix functionality of accordion
 
 ## Revisions
-* 
+* All revisions were made to address feedback, except for mistakes with respect to git commits :(
+* Improvements were also made to validate the site's HTML and CSS code and to improve the performance and accessibility of the demo site
+
+
+## Reflection
+* I realized that the testing phase of a website can be pretty lengthy and time-consuming given how many revisions and improvements usually need to be made (especially as a beginner developer).
+* Next time, I would ensure that all of my images were properly compressed before adding them to the site instead of thinking oh yes this will be easy to fix later. I ended up feeling a bit panicked and rushed at the end to try and complete all of the testing tasks and then re-testing to ensure I had addressed the issues that came up.
+
+## Bonus Revisions
+*
+
+
