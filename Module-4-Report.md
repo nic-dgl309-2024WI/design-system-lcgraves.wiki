@@ -14,6 +14,9 @@
 
 ## Revisions
 * All revisions were made to address feedback, except for mistakes with respect to git commits :(
+* I also added in some animations for different elements on the page
+* I restyled the cards, added a simple hover effect and made sure the cards were clickable
+* I added in a close button for the mobile menu
 * Improvements were also made to validate the site's HTML and CSS code and to improve the performance and accessibility of the demo site
 
 
